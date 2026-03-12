@@ -1,4 +1,4 @@
 1:"$Sreact.fragment"
 2:I[3201,["/flexbag_site/_next/static/chunks/173e95f7e9447133.js","/flexbag_site/_next/static/chunks/24efe69a6585a6f6.js"],"default"]
 3:I[65202,["/flexbag_site/_next/static/chunks/173e95f7e9447133.js","/flexbag_site/_next/static/chunks/24efe69a6585a6f6.js"],"default"]
-0:{"buildId":"hooWUiBFWmQ2KpmCnfyYW","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"KuhjVB7VsxFppc9GmijMv","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
